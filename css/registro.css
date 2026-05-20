@@ -1,0 +1,60 @@
+body {
+    text-align: center;
+}
+
+body::before {
+    content: "";
+    background: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+}
+
+.Registro {
+    border: 1px solid black;
+    background-color: rgba(0, 0, 0, 0.493);
+    color: rgb(0, 0, 0);
+    width: 30%;
+    margin: auto;
+    padding: 15px;
+    background-image: url(../img/cute-kawaii-hot-pink-happy-260nw-2195040277.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+article {
+    text-align: center;
+    margin: 10%;
+}
+
+input {
+    background-color: rgb(253, 190, 237);
+}
+
+h1 {
+    text-align: center;
+}
+
+.fondo-imagen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("../img/pasteel-polvo-elementos-dibujados-mano-fondo_52683-40299.avif");
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+}
+
+a {
+    text-decoration: none;
+    border: 1px solid black;
+    padding: 5px;
+    background-color: rgb(253, 190, 237);
+    color: black;
+}

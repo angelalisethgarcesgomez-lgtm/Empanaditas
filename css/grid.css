@@ -1,0 +1,337 @@
+
+body{
+    background-color: yellow;
+}
+
+
+/*punto de quiebre para mantallas pequeñas con nombre xs */
+@media screen and (max-width: 255px){
+    body{
+        background-color: rgba(170, 165, 165, 0.795);
+    }
+    header{
+        background-color: white;
+        
+    }
+       button{
+        border-radius: 10px;
+        background-color:  rgb(38, 206, 218);
+        height: 2em;
+       
+    }
+    .xs-1{
+        width: 8,333%;
+    } 
+    .xs-2{
+        width: 16,666%;
+    } 
+    .xs-3{
+        width: 25%;
+    } 
+    .xs-4{
+        width: 33,333%;
+    } 
+    .xs-5{
+        width: 41,666%;
+    } 
+    .xs-6{
+        width: 50%;
+    } 
+    .xs-7{
+        width: 58,333%;
+    } 
+    .xs-8{
+        width: 66,666%;
+    } 
+    .xs-9{
+        width: 75%;
+    } 
+    .xs-10{
+        width: 83,333%;
+    } 
+    .xs-11{
+        width: 91,666%;
+    } 
+    .xs-12{
+        width: 100%;
+    }
+    h1{
+        color: black;
+    }
+   ul{
+        list-style: none;
+        display: flex;
+        justify-content: space-around;
+    }
+}
+/*punto de quiebre para mantallas pequeñas con nombre  s */
+@media screen and (min-width: 256px) and (max-width: 767px) {
+    body{
+        background-color:  rgba(170, 165, 165, 0.795);
+    } 
+    header{
+        background-color: white;
+    }
+    section{
+        display: flex;
+    }
+    ul{
+        list-style: none;
+        display: flex;
+        justify-content: space-around;
+    }
+       button{
+        border-radius: 10px;
+        background-color:  rgb(38, 206, 218);
+        height: 2em;
+    }
+    .s-1{
+        width: 8,333%;
+    } 
+    .s-2{
+        width: 16,666%;
+    } 
+    .s-3{
+        width: 25%;
+    } 
+    .s-4{
+        width: 33,333%;
+    } 
+    .s-5{
+        width: 41,666%;
+    } 
+    .s-6{
+        width: 50%;
+    } 
+    .s-7{
+        width: 58,333%;
+    } 
+    .s-8{
+        width: 66,666%;
+    } 
+    .s-9{
+        width: 75%;
+    } 
+    .s-10{
+        width: 83,333%;
+    } 
+    .s-11{
+        width: 91,666%;
+    } 
+    .s-12{
+        width: 100%;
+    }
+     h1{
+        color: black;
+    }
+    
+}
+/*punto de quiebre para mantallas pequeñas con nombre m */
+@media screen and (min-width: 768px) and (max-width: 1000px) {
+    body{
+        background-color:  rgba(170, 165, 165, 0.795);
+    }
+   header{
+    background-color: white;
+   }
+    section{
+        display: flex;
+    }
+     ul{
+        list-style: none;
+        display: flex;
+        justify-content: space-around;
+    }
+       button{
+        border-radius: 10px;
+        background-color:  rgb(38, 206, 218);
+        height: 2em;
+    }
+    p{
+        background-color: blue;
+        border: 5px solid blue;
+    }
+    .m-1{
+        width: 8,333%;
+    } 
+    .m-2{
+        width: 16,666%;
+    } 
+    .m-3{
+        width: 25%;
+    } 
+    .m-4{
+        width: 33,333%;
+    } 
+    .m-5{
+        width: 41,666%;
+    } 
+    .m-6{
+        width: 50%;
+    } 
+    .m-7{
+        width: 58,333%;
+    } 
+    .m-8{
+        width: 66,666%;
+    } 
+    .m-9{
+        width: 75%;
+    } 
+    .m-10{
+        width: 83,333%;
+    } 
+    .m-11{
+        width: 91,666%;
+    } 
+    .m-12{
+        width: 100%;
+    }
+     h1{
+        color: black;
+    }
+}
+/*punto de quiebre para mantallas pequeñas con nombre l */
+@media screen and (min-width: 1001px) and (max-width: 11465px) {
+    body{
+        background-color:  rgba(170, 165, 165, 0.795);
+    } 
+     section{
+        display: flex;
+        justify-content: space-around;
+    }
+    header{
+        display: flex;
+        justify-content: space-around;
+        background-color: white;
+    }
+      ul{
+        list-style: none;
+        display: flex;
+        justify-content: space-around;
+        gap: 5em;
+    }
+
+    img{
+        width: 100px;
+        height: auto;
+      
+    }
+    h1{
+        color: black;
+    }
+    button{
+        border-radius: 10px;
+        background-color:  rgb(38, 206, 218);
+        height: 2em;
+    }
+    
+    .l-1{
+        width: 8,333%;
+    } 
+    .l-2{
+        width: 16,666%;
+    } 
+    .l-3{
+        width: 25%;
+    } 
+    .l-4{
+        width: 33,333%;
+    } 
+    .l-5{
+        width: 41,666%;
+    } 
+    .l-6{
+        width: 50%;
+    } 
+    .l-7{
+        width: 58,333%;
+    } 
+    .l-8{
+        width: 66,666%;
+    } 
+    .l-9{
+        width: 75%;
+    } 
+    .l-10{
+        width: 83,333%;
+    } 
+    .l-11{
+        width: 91,666%;
+    } 
+    .l-12{
+        width: 100%;
+    }
+}
+/*punto de quiebre para mantallas pequeñas con nombre g */
+@media screen and (min-width:1466px){ 
+  body{
+        background-color:   rgba(170, 165, 165, 0.795);
+    } 
+      section{
+        display: flex;
+        justify-content: space-around;
+    }
+    header{
+        display: flex;
+        justify-content: space-around;
+        background-color: white;
+    }
+      ul{
+        list-style: none;
+        display: flex;
+        justify-content: space-around;
+        gap: 5em;
+    }
+
+    img{
+        width: 100px;
+        height: auto;
+      
+    }
+    h1{
+        color: black;
+    }
+       button{
+        border-radius: 10px;
+        background-color: rgb(38, 206, 218);
+        height: 2em;
+    }
+
+    .g-1{
+        width: 8,333%;
+    } 
+    .g-2{
+        width: 16,666%;
+    } 
+    .g-3{
+        width: 25%;
+    } 
+    .g-4{
+        width: 33,333%;
+    } 
+    .g-5{
+        width: 41,666%;
+    } 
+    .g-6{
+        width: 50%;
+    } 
+    .g-7{
+        width: 58,333%;
+    } 
+    .g-8{
+        width: 66,666%;
+    } 
+    .g-9{
+        width: 75%;
+    } 
+    .g-10{
+        width: 83,333%;
+    } 
+    .g-11{
+        width: 91,666%;
+    } 
+    .g-12{
+        width: 100%;
+    } 
+}
